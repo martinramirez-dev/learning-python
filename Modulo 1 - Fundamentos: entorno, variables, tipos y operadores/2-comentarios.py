@@ -1,4 +1,3 @@
-
 # 2 - Comentarios, print() y type()
 
 # esto es un comentario
