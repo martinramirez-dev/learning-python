@@ -1,4 +1,4 @@
-### PUNTO 1 - EJERCICIO 1 ###
+### MODULO 1 - EJERCICIO 1 ###
 ### Pasar Celsius a Fahrenheit y viceversa ###
 
 celsius = 25
