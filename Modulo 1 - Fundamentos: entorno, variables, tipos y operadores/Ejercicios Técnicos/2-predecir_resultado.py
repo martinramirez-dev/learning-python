@@ -19,4 +19,4 @@ print("5)",round(2.5))
 
 # int deja el numero entero sin decimales, sin redondear, este caso serían -3.5 enteros: -3
 print("\n== Pregunta Extra ==")
-print(int(7 // -2))
+print(int(7 / -2))
